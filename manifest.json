@@ -1,24 +1,17 @@
 {
+  "id": "./",
   "name": "e-RPH SeMSe 2027",
   "short_name": "e-RPH SeMSe",
-  "description": "Sistem e-RPH SMK Senai, Kulai",
+  "description": "Rancangan Pengajaran Harian SMK Senai, Kulai",
+  "lang": "ms",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#3730a3",
-  "theme_color": "#3730a3",
+  "background_color": "#f6f6fc",
+  "theme_color": "#30226f",
   "icons": [
-    {
-      "src": "https://lh3.googleusercontent.com/d/1hsI-NewbR_Lrr0GGv9OEOYtqzLpgoTxb",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "https://lh3.googleusercontent.com/d/1hsI-NewbR_Lrr0GGv9OEOYtqzLpgoTxb",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    {"src":"./ikon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./logo.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./ikon-bulat.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
   ]
 }

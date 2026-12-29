@@ -1,70 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ms">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>e-RPH SeMSe 2027 | SMK Senai</title>
-
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
-  <meta name="theme-color" content="#3730a3">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="e-RPH SeMSe">
-
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: linear-gradient(135deg, #3730a3, #7e22ce);
-      color: #ffffff;
-      height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-    }
-    img {
-      width: 96px;
-      height: 96px;
-      object-fit: contain;
-      background: #ffffff;
-      padding: 10px;
-      border-radius: 24px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-      margin-bottom: 18px;
-    }
-    h1 { font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; }
-    p { font-size: 0.9rem; opacity: 0.9; margin-bottom: 20px; }
-    a {
-      display: inline-block;
-      background: #fbbf24;
-      color: #0f172a;
-      text-decoration: none;
-      font-weight: 800;
-      padding: 12px 24px;
-      border-radius: 14px;
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-    }
-  </style>
-
-  <script>
-    const TARGET_URL = "https://script.google.com/macros/s/AKfycbwa8aSzwNqnXkoQI6zK371Kcp46xo6CB1q0Vv2WiiEt4SVO06mFL43_EK1Po3ShBFpB/exec";
-    window.addEventListener("load", function () {
-      setTimeout(function () {
-        window.location.replace(TARGET_URL);
-      }, 300);
-    });
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-RPH SeMSe 2027 | SMK Senai</title>
+<link rel="manifest" href="./manifest.json?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="./ikon-192.png">
+<link rel="apple-touch-icon" href="./ikon-192.png">
+<meta name="theme-color" content="#30226f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="e-RPH SeMSe">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6fc;color:#211945;font:16px/1.5 system-ui,sans-serif}
+main{max-width:448px;margin:auto;padding:clamp(20px,5vh,52px) 20px}
+header{text-align:center}
+img{width:104px;height:104px;border-radius:26px;box-shadow:0 4px 20px #28205a15}
+header p{font-size:.76rem;letter-spacing:.16em;font-weight:750;color:#5645a3;margin:14px 0 5px}
+h1{margin:0;font-size:clamp(1.45rem,6.5vw,1.88rem);letter-spacing:-.035em}
+h1 span{font-weight:450}
+section{margin:25px 0 22px;padding:20px;border-radius:20px;background:white;box-shadow:0 5px 28px #28205a0a;border:1px solid #e2dff0}
+h2{font-size:1.15rem;margin:0 0 8px}
+p{margin:0;color:#514f67;font-size:.93rem}
+button,a{cursor:pointer;font:inherit;font-weight:700;width:100%;text-align:center;padding:13px 8px;border-radius:13px;border:0;display:block;text-decoration:none}
+button{margin-top:18px;background:linear-gradient(105deg,#372b99,#6723ae);color:white}
+a{border:1.5px solid #50409f;color:#3f3186}
+#status{margin-top:12px;font-size:.87rem}
+[hidden]{display:none!important}
+ol{padding-left:22px;font-size:.94rem;margin-bottom:0}
+li{margin-top:9px;padding-left:4px}li::marker{color:#5842ab;font-weight:700}
+footer{text-align:center}footer p{margin:10px 0 0;font-size:.85rem}
+</style>
 </head>
 <body>
-  <img src="logo.png" alt="Logo SMK Senai">
-  <h1>e-RPH SeMSe 2027</h1>
-  <p>Sedang membuka aplikasi...</p>
-  <a href="https://script.google.com/macros/s/AKfycbwa8aSzwNqnXkoQI6zK371Kcp46xo6CB1q0Vv2WiiEt4SVO06mFL43_EK1Po3ShBFpB/exec">
-    Buka Sekarang
-  </a>
+<main>
+<header>
+<img src="./logo.png" width="104" height="104" alt="Logo SMK Senai">
+<p>SMK SENAI · KULAI</p>
+<h1>e-RPH SeMSe <span>2027</span></h1>
+</header>
+<section id="panel">
+<h2>Pasang ikon sekolah</h2>
+<p>Untuk melihat logo SMK Senai pada skrin utama, pasang ikon di halaman ini sebelum membuka e-RPH.</p>
+<button id="install" hidden>Pasang e-RPH SeMSe</button>
+<div id="manual">
+<ol id="android">
+<li>Dalam Chrome, tekan menu <b>⋮</b> di penjuru kanan atas.</li>
+<li>Pilih <b>Install and create shortcut</b> atau <b>Add to Home screen</b>.</li>
+<li>Semak logo sekolah dan pilih <b>Install</b>. Jika pilihan itu tiada, pilih <b>Create shortcut</b>.</li>
+</ol>
+<ol id="apple" hidden>
+<li>Buka halaman ini dalam Safari dan tekan <b>Kongsi</b>.</li>
+<li>Pilih <b>Tambah ke Skrin Utama</b> dan tekan <b>Tambah</b>.</li>
+</ol>
+</div>
+<p role="status" id="status" hidden></p>
+</section>
+<footer>
+<a id="open" href="https://script.google.com/macros/s/AKfycbwa8aSzwNqnXkoQI6zK371Kcp46xo6CB1q0Vv2WiiEt4SVO06mFL43_EK1Po3ShBFpB/exec">Buka e-RPH sekarang</a>
+<p id="hint">Pautan ini membuka Google Apps Script.</p>
+</footer>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const installed = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+if (installed) {
+  byId('panel').hidden = true;
+  byId('hint').textContent = 'Jika e-RPH tidak terbuka, tekan butang di atas.';
+  location.replace(byId('open').href);
+} else {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  byId('apple').hidden = !ios;
+  byId('android').hidden = ios;
+  const install = byId('install');
+  let invitation;
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    invitation = event;
+    install.hidden = false;
+    byId('manual').hidden = true;
+  });
+  install.addEventListener('click', async () => {
+    if (!invitation) return;
+    const promptEvent = invitation;
+    invitation = null;
+    install.hidden = true;
+    byId('manual').hidden = false;
+    try {
+      await promptEvent.prompt();
+      await promptEvent.userChoice;
+    } catch (error) { console.warn(error); }
+  });
+  window.addEventListener('appinstalled', () => {
+    install.hidden = true;
+    byId('manual').hidden = true;
+    byId('status').hidden = false;
+    byId('status').textContent = 'Pemasangan diterima. Cari ikon e-RPH SeMSe pada telefon anda.';
+  });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
+}
+</script>
 </body>
 </html>
